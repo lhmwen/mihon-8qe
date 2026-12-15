@@ -35,11 +35,12 @@ SHA-256: 01afe00de8d32536c29803abca613c159071045bd1b5e2aa1476ef09a1e45d6c
 | `store.json` | 新版商店描述符（NetworkExtensionStore） |
 | `repo.json` | 传统仓库元信息（旧版索引入口用） |
 | `index.min.json` | 传统扩展索引 |
-| `tachiyomi-zh.basese-v1.0.0.apk` | 扩展包 |
+| `tachiyomi-zh.basese-v1.0.1.apk` | 扩展包 |
 | `icon.png` | 图标 |
 
 ## 说明
 
-- 包名 `tachiyomi.extension.zh.basese`，版本 1.0.0，语言 `zh`
+- 包名 `tachiyomi.extension.zh.basese`，版本 1.0.1（code 2），语言 `zh`
+- 1.0.1 修复：图片请求补上 `Accept: image/...` 头，绕过 `img.xchina.io` 的 Cloudflare 403
 - 一个套图 = 一个漫画，唯一章节包含全部图片；只取图片，不含套图里的视频
 - 签名指纹固定，换签名会导致 Mihon 拒装；升级时保持同一 keystore 并同步 `store.json`、`index.min.json` 里的版本号与 APK 文件名

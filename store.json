@@ -1,0 +1,37 @@
+{
+  "name": "8色人体摄影",
+  "badgeLabel": "8SE",
+  "signingKey": "01afe00de8d32536c29803abca613c159071045bd1b5e2aa1476ef09a1e45d6c",
+  "contact": {
+    "website": "https://github.com/lhmwen/mihon-8qe",
+    "discord": null
+  },
+  "iconUrl": "https://lhmwen.github.io/mihon-8qe/icon.png",
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "8色人体摄影",
+        "packageName": "tachiyomi.extension.zh.basese",
+        "resources": {
+          "apkUrl": "https://lhmwen.github.io/mihon-8qe/tachiyomi-zh.basese-v1.0.0.apk",
+          "iconUrl": "https://lhmwen.github.io/mihon-8qe/icon.png"
+        },
+        "extensionLib": "1.6",
+        "versionCode": 1,
+        "versionName": "1.0.0",
+        "contentWarning": "NSFW",
+        "sources": [
+          {
+            "id": 8800001,
+            "name": "8色人体摄影",
+            "language": "zh",
+            "homeUrl": "https://8se.me",
+            "mirrorUrls": [],
+            "message": null
+          }
+        ]
+      }
+    ]
+  },
+  "extensionListUrl": null
+}
